@@ -19,12 +19,16 @@ I build web applications and backend services with a focus on REST APIs, authent
 
 | Project | What it demonstrates |
 |---|---|
-| [k6_load](https://github.com/hemanth0banka/k6_load) | Go-based load-testing tool with concurrent virtual users, script management, result statistics, and Docker Compose. |
+| [JobSearch](https://github.com/hemanth0banka/jobSearch) | Job-search and application-tracking platform with company browsing, applied-job tracking, reminders, authenticated APIs, and file-upload support. |
 | [CareerPilot-AI](https://github.com/hemanth0banka/CareerPilot-AI) | AI-assisted career and job-search application with a TypeScript/Express backend and React frontend. |
 | [LiveCodeEditor](https://github.com/hemanth0banka/LiveCodeEditor) | Collaborative code editor with real-time updates, live preview, authentication, and project management. |
 | [GroupChatApp](https://github.com/hemanth0banka/GroupChatApp) | Real-time group chat built with Node.js, Express, Socket.IO, and MySQL. |
 | [ExpenseTracker](https://github.com/hemanth0banka/ExpenseTracker) | Expense management workflows with authentication, analytics, and AI-assisted queries. |
-| [Bulk User Management](https://github.com/hemanth0banka/Bulk-user-management) | Node.js, Express, and MongoDB API for bulk user creation and updates with partial-failure handling. |
+| [k6_load](https://github.com/hemanth0banka/k6_load) | Go-based load-testing tool with concurrent virtual users, script management, result statistics, and Docker Compose. |
+
+## Practice Project
+
+- [Bulk User Management](https://github.com/hemanth0banka/Bulk-user-management) — A focused Node.js, Express, and MongoDB practice project for bulk user creation and updates, including partial-failure handling. It is a CRUD/bulk-operations exercise rather than a flagship application.
 
 ## Technologies
 
