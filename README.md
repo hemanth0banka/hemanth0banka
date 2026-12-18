@@ -1,34 +1,43 @@
-# Hi, I'm Hemanth Kumar Banka
+# Hemanth Kumar Banka
 
-Full Stack Developer interested in building practical applications, backend systems, and reliable APIs.
+**Backend & Full-Stack Developer | Node.js · Java · JavaScript**
 
-## About Me
-- Full Stack Developer with hands-on project and internship experience.
-- Interested in backend engineering, system design, and problem solving.
-- Worked with JavaScript, Node.js, Express.js, React, and databases.
-- Practicing Data Structures and Algorithms using Java.
-- Learning and applying Low-Level Design (LLD) and High-Level Design (HLD) concepts.
+I build web applications and backend services, with a focus on REST APIs, authentication, data modelling, and practical product workflows. I have full-stack internship experience and continue to strengthen my engineering fundamentals through hands-on projects.
 
-## Technical Skills
-**Languages:** Java, JavaScript, TypeScript, SQL
-**Frontend:** React.js, HTML, CSS
-**Backend:** Node.js, Express.js, REST APIs, Socket.IO
-**Databases:** MongoDB, MySQL, PostgreSQL
-**Concepts:** Authentication, JWT, RBAC, OOP, Data Structures and Algorithms, System Design (LLD/HLD)
-**Tools:** Git, GitHub, Docker
+- **Core stack:** JavaScript, Node.js, Express.js, React, MySQL, MongoDB
+- **Also worked with:** TypeScript, Java, PostgreSQL, Socket.IO, Python
+- **Engineering interests:** Backend development, API design, authentication & authorization, system design
+- **Problem solving:** Data Structures & Algorithms in Java
+- **Currently learning:** Low-Level Design (LLD), High-Level Design (HLD), and scalable system design
 
-## Selected Projects
-- LiveCodeEditor — Real-time collaborative code editor with live preview and AI-assisted suggestions.
-- ExpenseTracker — Expense management application with analytics and related integrations.
-- jobSearch — Job search and application tracking application.
-- GroupChatApp — Real-time group chat application.
-- CareerPilot-AI — AI-assisted career and job-search platform.
+## Featured Projects
 
-## Current Focus
-- Data Structures and Algorithms
-- Low-Level Design and High-Level Design
-- Backend engineering and scalable application development
+| Project | What it demonstrates |
+|---|---|
+| [LiveCodeEditor](https://github.com/hemanth0banka/LiveCodeEditor) | Collaborative code-editing experience with real-time updates and live preview. |
+| [ExpenseTracker](https://github.com/hemanth0banka/ExpenseTracker) | Expense management workflows, authentication, analytics, and AI-assisted queries. |
+| [jobSearch](https://github.com/hemanth0banka/jobSearch) | Job application tracking, company browsing, reminders, and file uploads. |
+| [GroupChatApp](https://github.com/hemanth0banka/GroupChatApp) | Real-time group chat built around Node.js, Express, Socket.IO, and MySQL. |
+| [CareerPilot-AI](https://github.com/hemanth0banka/CareerPilot-AI) | An AI-assisted career platform for job discovery and resume workflows. |
+| [medical-document-portal](https://github.com/hemanth0banka/medical-document-portal) | A web portal for managing medical documents. |
+
+## Technologies
+
+**Languages:** Java · JavaScript · TypeScript · SQL  
+**Frontend:** React · HTML · CSS  
+**Backend:** Node.js · Express.js · REST APIs · Socket.IO  
+**Databases:** MySQL · MongoDB · PostgreSQL  
+**Concepts:** OOP · DSA · JWT authentication · RBAC · LLD · HLD · System Design  
+**Tools:** Git · GitHub · Docker
+
+## GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hemanth0banka&show_icons=true&hide_title=true&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hemanth0banka&layout=compact)
 
 ## Connect
-- GitHub: https://github.com/hemanth0banka
-- LinkedIn: https://www.linkedin.com/in/hemanth-kumar-banka-37b713299/
+
+- [LinkedIn](https://www.linkedin.com/in/hemanth-kumar-banka-37b713299/)
+- [Portfolio](https://hemanth0banka.github.io/Hemanth/)
+- [Email](mailto:bankahemanth@gmail.com)
+- [GitHub](https://github.com/hemanth0banka)
