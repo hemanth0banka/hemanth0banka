@@ -6,8 +6,14 @@ I build web applications and backend services, with a focus on REST APIs, authen
 
 - **Core stack:** JavaScript, Node.js, Express.js, React, MySQL, MongoDB
 - **Also worked with:** TypeScript, Java, PostgreSQL, Socket.IO, Python
-- **Engineering interests:** Backend development, API design, authentication & authorization, scalable systems
+- **Engineering focus:** Backend development, API design, authentication & authorization, scalable application design
 - **Problem solving:** Data Structures & Algorithms in Java
+
+## Technical Strengths
+
+- **System Design:** Requirements analysis, component design, API design, scalability fundamentals
+- **Low-Level Design:** Object-oriented design, class relationships, interfaces, and design patterns
+- **High-Level Design:** Service boundaries, database choices, caching, and communication patterns
 
 ## Featured Projects
 
@@ -26,7 +32,7 @@ I build web applications and backend services, with a focus on REST APIs, authen
 **Frontend:** React · HTML · CSS  
 **Backend:** Node.js · Express.js · REST APIs · Socket.IO  
 **Databases:** MySQL · MongoDB · PostgreSQL  
-**Concepts:** OOP · DSA · JWT authentication · RBAC  
+**Core concepts:** OOP · DSA · System Design · LLD · HLD · JWT authentication · RBAC  
 **Tools:** Git · GitHub · Docker
 
 ## GitHub Activity
