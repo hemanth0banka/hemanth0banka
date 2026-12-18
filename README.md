@@ -2,13 +2,12 @@
 
 **Backend & Full-Stack Developer | Node.js · Java · JavaScript**
 
-I build web applications and backend services, with a focus on REST APIs, authentication, data modelling, and practical product workflows. I have full-stack internship experience and continue to strengthen my engineering fundamentals through hands-on projects.
+I build web applications and backend services, with a focus on REST APIs, authentication, data modelling, and practical product workflows. I have full-stack internship experience and build projects independently.
 
 - **Core stack:** JavaScript, Node.js, Express.js, React, MySQL, MongoDB
 - **Also worked with:** TypeScript, Java, PostgreSQL, Socket.IO, Python
-- **Engineering interests:** Backend development, API design, authentication & authorization, system design
+- **Engineering interests:** Backend development, API design, authentication & authorization, scalable systems
 - **Problem solving:** Data Structures & Algorithms in Java
-- **System Design:** Completed the System Design coursework in parallel with DSA; now practising LLD/HLD concepts and applying them in design problems
 
 ## Featured Projects
 
@@ -27,7 +26,7 @@ I build web applications and backend services, with a focus on REST APIs, authen
 **Frontend:** React · HTML · CSS  
 **Backend:** Node.js · Express.js · REST APIs · Socket.IO  
 **Databases:** MySQL · MongoDB · PostgreSQL  
-**Concepts:** OOP · DSA · JWT authentication · RBAC · LLD · HLD · System Design  
+**Concepts:** OOP · DSA · JWT authentication · RBAC  
 **Tools:** Git · GitHub · Docker
 
 ## GitHub Activity
