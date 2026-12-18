@@ -1,17 +1,17 @@
 # Hemanth Kumar Banka
 
-**Backend & Full-Stack Developer | Node.js · Java · JavaScript**
+**Backend & Full-Stack Developer | Node.js · JavaScript · TypeScript · Go**
 
-I build web applications and backend services, with a focus on REST APIs, authentication, data modelling, and practical product workflows. I have full-stack internship experience and build projects independently.
+I build web applications and backend services with a focus on REST APIs, authentication, data modelling, and practical product workflows. I have full-stack internship experience and independently build projects.
 
-- **Core stack:** JavaScript, Node.js, Express.js, React, MySQL, MongoDB
-- **Also worked with:** TypeScript, Java, PostgreSQL, Socket.IO, Python
-- **Engineering focus:** Backend development, API design, authentication & authorization, scalable application design
+- **Core stack:** JavaScript, TypeScript, Node.js, Express.js, React, MySQL, MongoDB
+- **Additional tools:** Go, Socket.IO, Docker, Git
 - **Problem solving:** Data Structures & Algorithms in Java
+- **Engineering focus:** API design, authentication and authorization, System Design, LLD, and HLD
 
 ## Technical Strengths
 
-- **System Design:** Requirements analysis, component design, API design, scalability fundamentals
+- **System Design:** Requirements analysis, component design, API design, and scalability fundamentals
 - **Low-Level Design:** Object-oriented design, class relationships, interfaces, and design patterns
 - **High-Level Design:** Service boundaries, database choices, caching, and communication patterns
 
@@ -19,26 +19,21 @@ I build web applications and backend services, with a focus on REST APIs, authen
 
 | Project | What it demonstrates |
 |---|---|
-| [LiveCodeEditor](https://github.com/hemanth0banka/LiveCodeEditor) | Collaborative code-editing experience with real-time updates and live preview. |
-| [ExpenseTracker](https://github.com/hemanth0banka/ExpenseTracker) | Expense management workflows, authentication, analytics, and AI-assisted queries. |
-| [jobSearch](https://github.com/hemanth0banka/jobSearch) | Job application tracking, company browsing, reminders, and file uploads. |
-| [GroupChatApp](https://github.com/hemanth0banka/GroupChatApp) | Real-time group chat built around Node.js, Express, Socket.IO, and MySQL. |
-| [CareerPilot-AI](https://github.com/hemanth0banka/CareerPilot-AI) | An AI-assisted career platform for job discovery and resume workflows. |
-| [medical-document-portal](https://github.com/hemanth0banka/medical-document-portal) | A web portal for managing medical documents. |
+| [k6_load](https://github.com/hemanth0banka/k6_load) | Go-based load-testing tool with concurrent virtual users, script management, result statistics, and Docker Compose. |
+| [CareerPilot-AI](https://github.com/hemanth0banka/CareerPilot-AI) | AI-assisted career and job-search application with a TypeScript/Express backend and React frontend. |
+| [LiveCodeEditor](https://github.com/hemanth0banka/LiveCodeEditor) | Collaborative code editor with real-time updates, live preview, authentication, and project management. |
+| [GroupChatApp](https://github.com/hemanth0banka/GroupChatApp) | Real-time group chat built with Node.js, Express, Socket.IO, and MySQL. |
+| [ExpenseTracker](https://github.com/hemanth0banka/ExpenseTracker) | Expense management workflows with authentication, analytics, and AI-assisted queries. |
+| [Bulk User Management](https://github.com/hemanth0banka/Bulk-user-management) | Node.js, Express, and MongoDB API for bulk user creation and updates with partial-failure handling. |
 
 ## Technologies
 
-**Languages:** Java · JavaScript · TypeScript · SQL  
+**Languages:** JavaScript · TypeScript · Go · SQL  
 **Frontend:** React · HTML · CSS  
 **Backend:** Node.js · Express.js · REST APIs · Socket.IO  
-**Databases:** MySQL · MongoDB · PostgreSQL  
-**Core concepts:** OOP · DSA · System Design · LLD · HLD · JWT authentication · RBAC  
+**Databases:** MySQL · MongoDB  
+**Core concepts:** OOP · DSA · System Design · LLD · HLD · JWT · RBAC  
 **Tools:** Git · GitHub · Docker
-
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hemanth0banka&show_icons=true&hide_title=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hemanth0banka&layout=compact)
 
 ## Connect
 
