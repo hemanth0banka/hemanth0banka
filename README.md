@@ -8,7 +8,7 @@ I build web applications and backend services, with a focus on REST APIs, authen
 - **Also worked with:** TypeScript, Java, PostgreSQL, Socket.IO, Python
 - **Engineering interests:** Backend development, API design, authentication & authorization, system design
 - **Problem solving:** Data Structures & Algorithms in Java
-- **Currently learning:** Low-Level Design (LLD), High-Level Design (HLD), and scalable system design
+- **System Design:** Completed the System Design coursework in parallel with DSA; now practising LLD/HLD concepts and applying them in design problems
 
 ## Featured Projects
 
