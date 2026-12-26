@@ -1,53 +1,36 @@
 # Hemanth Kumar Banka
 
-**Backend & Full-Stack Developer | Node.js · JavaScript · TypeScript · Go**
+**Software Engineer | Backend & Full-Stack Development**
 
-I build web applications and backend services with a focus on REST APIs, authentication, data modelling, and practical product workflows. I have full-stack internship experience and independently build projects.
+I build backend services and full-stack applications, with an emphasis on REST APIs, authentication and authorization, data modelling, and practical product workflows. I have full-stack development internship experience and continue to build and document independent projects.
 
-- **Core stack:** JavaScript, TypeScript, Node.js, Express.js, React, MySQL, MongoDB
-- **Additional tools:** Go, Socket.IO, Docker, Git
+- **Core technologies:** JavaScript, TypeScript, Java, Node.js, Express.js, React
+- **Databases:** MySQL, MongoDB
+- **Backend engineering:** REST APIs, JWT authentication, authorization, Socket.IO
 - **Problem solving:** Data Structures & Algorithms in Java
-- **Engineering focus:** API design, authentication and authorization, System Design, LLD, and HLD
+- **Design:** Object-oriented design, Low-Level Design, design patterns, and system-design fundamentals
+- **Tools:** Git, GitHub, Docker
 
-## Technical Strengths
+## Selected Projects
 
-- **System Design:** Requirements analysis, component design, API design, and scalability fundamentals
-- **Low-Level Design:** Object-oriented design, class relationships, interfaces, and design patterns
-- **High-Level Design:** Service boundaries, database choices, caching, and communication patterns
-
-## Featured Projects
-
-These six projects are pinned on my GitHub profile.
-
-| Project | What it demonstrates |
+| Project | Overview |
 |---|---|
-| [LiveCodeEditor](https://github.com/hemanth0banka/LiveCodeEditor) | Real-time collaborative code editor with live preview, project management, authentication, and Gemini-assisted suggestions. |
-| [ExpenseTracker](https://github.com/hemanth0banka/ExpenseTracker) | Web-based expense management app built with Node.js, Express, and MySQL, featuring authentication, AI-assisted queries, and payment integration. |
-| [GroupChatApp](https://github.com/hemanth0banka/GroupChatApp) | Real-time group chat application with Node.js, Express, and Socket.IO, featuring authentication and AI-powered messaging. |
-| [CareerPilot-AI](https://github.com/hemanth0banka/CareerPilot-AI) | AI-assisted career and job-search application with a TypeScript/Express backend and React frontend, including resume parsing and AI-powered suggestions. |
-| [JobSearch](https://github.com/hemanth0banka/jobSearch) | Job-search platform for exploring opportunities and managing job applications. |
-| [Medical Document Portal](https://github.com/hemanth0banka/medical-document-portal) | Full-stack medical document portal with React and Node.js/Express for uploading, viewing, downloading, and managing PDF documents. |
+| [JobSearch](https://github.com/hemanth0banka/jobSearch) | Job-search workflow application with authentication, profiles, job discovery and posting, application tracking, reminders, scheduled email notifications, and document uploads. |
+| [LiveCodeEditor](https://github.com/hemanth0banka/LiveCodeEditor) | Browser-based HTML/CSS/JavaScript editor with live preview, project management, authentication, Socket.IO communication, and Gemini-assisted suggestions. |
+| [ExpenseTracker](https://github.com/hemanth0banka/ExpenseTracker) | Expense-management web application built with Node.js, Express, and MySQL, including authentication, expense operations, AI-assisted queries, and premium-feature routes. |
+| [GroupChatApp](https://github.com/hemanth0banka/GroupChatApp) | Group-chat application using Node.js, Express, Socket.IO, and MySQL, with authenticated routes and AI-related functionality. |
+| [Amazon — Low-Level Design](https://github.com/hemanth0banka/Amazon) | Java LLD exercise modelling an e-commerce checkout and order lifecycle, including cart, inventory reservation, payment strategies, and order states. |
+| [WhatsApp — Low-Level Design](https://github.com/hemanth0banka/Whatsapp) | Java LLD exercise modelling users, one-to-one and group conversations, messages, group membership, and administrator operations. |
 
-## Practice Project
+## Engineering Interests
 
-- [Bulk User Management](https://github.com/hemanth0banka/Bulk-user-management) — A focused Node.js, Express, and MongoDB practice project for bulk user creation and updates. It demonstrates CRUD and bulk-operation handling; it is not presented as a flagship application.
-
-## Additional Engineering Project
-
-- [k6_load](https://github.com/hemanth0banka/k6_load) — Go-based load-testing tool with concurrent virtual users, script management, result statistics, and Docker Compose.
-
-## Technologies
-
-**Languages:** JavaScript · TypeScript · Go · SQL  
-**Frontend:** React · HTML · CSS  
-**Backend:** Node.js · Express.js · REST APIs · Socket.IO  
-**Databases:** MySQL · MongoDB  
-**Core concepts:** OOP · DSA · System Design · LLD · HLD · JWT · RBAC  
-**Tools:** Git · GitHub · Docker
+- Designing maintainable backend services and clear API boundaries
+- Authentication, authorization, and data modelling
+- Object-oriented design and design patterns
+- Data Structures & Algorithms and interview problem solving
 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/hemanth-kumar-banka-37b713299/)
-- [Portfolio](https://hemanth0banka.github.io/Hemanth/)
 - [Email](mailto:bankahemanth@gmail.com)
 - [GitHub](https://github.com/hemanth0banka)
